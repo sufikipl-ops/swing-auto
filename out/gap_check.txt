@@ -1,49 +1,49 @@
-GAP CHECK 2026-11-27 09:26 IST (screen data date from screen_latest.csv)
+GAP CHECK 2026-11-30 09:26 IST (screen data date from screen_latest.csv)
 screen data date: 2026-11-06 | candidates: 45
 setup      symbol         status          trigger      open     gap%     ltp      vwap  note
-BREAKOUT   LT             TRIGGERED       4121.82    4137.3     0.48  4135.7   4140.47  below VWAP
-BREAKOUT   LUMAXTECH      TRIGGERED       2344.84    2330.0     0.11  2344.1   2339.33  
-BREAKOUT   SAILIFE        TRIGGERED       1816.71    1821.7     2.05  1807.7   1815.93  below VWAP
-BREAKOUT   SHYAMMETL      TRIGGERED        1306.3    1300.0    -0.05  1297.2   1300.47  below VWAP
-BREAKOUT   SYMBIOTEC      TRIGGERED       1527.33    1525.0     0.75  1538.7   1540.53  below VWAP
-PULLBACK   ARFIN          WAIT               97.0     95.69     1.64    95.1     95.23  2.00% below trigger; below VWAP
-BREAKOUT   BHARTIARTL     WAIT            2122.12    2089.0    -0.86  2093.0   2091.37  1.39% below trigger
-PULLBACK   CEIGALL        WAIT             388.84     381.0    -0.79  379.45    379.57  2.47% below trigger; below VWAP
-PULLBACK   INDUSTOWER     WAIT             384.03     380.0    -0.81  381.75    381.29  0.60% below trigger
-PREBREAK   INFY           WAIT             1200.0    1179.0     -0.2  1157.0   1163.87  3.72% below trigger; below VWAP
-PULLBACK   MONQ50         WAIT             230.23     226.4    -0.52  222.75    222.94  3.36% below trigger; below VWAP
-PULLBACK   APOLLO         RUNAWAY          428.63     426.5     3.11  436.35    432.84  LTP >1.5% above trigger
-PULLBACK   63MOONS        SKIP_GAPDOWN     959.46     866.0    -3.35   856.8    857.33  gap down; below VWAP
-PREBREAK   APLAPOLLO      API_BUSY        2241.24                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
-BREAKOUT   APLLTD         SKIP_GAPUP       985.98    1022.0     5.89  1017.2   1019.63  opened >1.5% above trigger; below VWAP
-BREAKOUT   ASAHIINDIA     SKIP_GAPUP      1040.74    1189.0    14.94 1196.15   1195.55  opened >1.5% above trigger
-PULLBACK   BLUESTARCO     SKIP_GAPUP      1581.58    1774.5    12.67  1755.3   1757.67  opened >1.5% above trigger; below VWAP
-PREBREAK   COFORGE        SKIP_GAPDOWN    2130.03    2020.0     -2.7  2044.5    2042.7  gap down
-PULLBACK   DHANBANK       SKIP_GAPUP        33.41     36.81    12.29   37.51     37.21  opened >1.5% above trigger
-BREAKOUT   ENTERO         SKIP_GAPDOWN    1938.54    1830.0     -3.7  1848.3   1845.07  gap down
-BREAKOUT   GLENMARK       SKIP_GAPUP      2685.18    2749.1     6.14  2762.8   2757.93  opened >1.5% above trigger
-BREAKOUT   HDFCBANK       SKIP_GAPUP       789.04     857.9     8.84  860.95    861.18  opened >1.5% above trigger; below VWAP
-PULLBACK   HLEGLAS        SKIP_GAPDOWN     433.98     391.7    -5.55  391.15    390.29  gap down
-BREAKOUT   ICICIBANK      SKIP_GAPUP      1572.77    1604.0     2.09  1607.1   1606.63  opened >1.5% above trigger
-PULLBACK   IPCALAB        SKIP_GAPDOWN    1996.99    1795.0    -7.56  1806.3    1803.3  gap down
-PREBREAK   ITCHOTELS      SKIP_GAPUP       178.18     186.1      6.7   186.2    186.51  opened >1.5% above trigger; below VWAP
-PULLBACK   JAIBALAJI      SKIP_GAPDOWN      69.37     62.48    -7.15   62.29     61.93  gap down
-BREAKOUT   MAHABANK       SKIP_GAPUP         87.0      94.3      8.5   94.81     94.79  opened >1.5% above trigger
-PREBREAK   MANKIND        SKIP_GAPUP      2563.76    2686.0     5.75  2690.7    2692.8  opened >1.5% above trigger; below VWAP
-PREBREAK   MANOMAY        SKIP_GAPUP       253.25    284.05     14.7   283.4    283.23  opened >1.5% above trigger
-PULLBACK   MOLBIO         SKIP_GAPUP      1379.38    1519.0    13.42  1516.0   1510.78  opened >1.5% above trigger
-BREAKOUT   MOTILALOFS     SKIP_GAPUP       1106.1    1217.0    10.44  1232.3   1231.18  opened >1.5% above trigger
-PULLBACK   MRPL           SKIP_GAPDOWN     177.08    166.91    -4.99  166.34    166.67  gap down; below VWAP
-BREAKOUT   NIFTY1         SKIP_GAPUP       279.99     292.3      5.6   286.9    288.66  opened >1.5% above trigger; below VWAP
-PULLBACK   PWL            SKIP_GAPUP       132.33    136.86     5.28  137.65    137.38  opened >1.5% above trigger
-PREBREAK   SALSTEEL       SKIP_GAPDOWN      92.59      83.5    -7.66    84.7     84.62  gap down
-PULLBACK   SHILPAMED      SKIP_GAPDOWN     970.77     835.8   -11.31  829.05    832.84  gap down; below VWAP
-PREBREAK   SONACOMS       SKIP_GAPDOWN     919.62     885.9    -1.57  896.75     894.3  gap down
-PULLBACK   SUNTV          SKIP_GAPUP       607.31     648.0     8.83  648.75    644.91  opened >1.5% above trigger
-PREBREAK   SYNGENE        API_BUSY         427.13                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
-PULLBACK   TARIL          SKIP_GAPDOWN     312.91     290.8    -5.14  295.15    293.67  gap down
-PREBREAK   TRENT          SKIP_GAPUP      3133.13    3262.6     5.96  3277.2   3279.93  opened >1.5% above trigger; below VWAP
-PREBREAK   UNIONBANK      SKIP_GAPUP       189.09    208.51     11.5  210.22    209.94  opened >1.5% above trigger
-PULLBACK   WHIRLPOOL      SKIP_GAPDOWN     832.98    793.45    -4.02  795.55    795.85  gap down; below VWAP
-PREBREAK   WIPRO          SKIP_STOP_HIT     201.9     197.4     -0.3  192.39     194.0  price at/below stop; below VWAP
+BREAKOUT   LT             TRIGGERED       4121.82    4120.8     0.08  4129.1   4126.37  
+BREAKOUT   LUMAXTECH      TRIGGERED       2344.84    2327.8     0.02  2377.8   2361.87  
+PULLBACK   PWL            TRIGGERED        132.33     132.5     1.92  132.76    132.52  
+BREAKOUT   SAILIFE        TRIGGERED       1816.71    1815.1     1.68  1827.7   1824.63  
+BREAKOUT   SHYAMMETL      TRIGGERED        1306.3    1319.0     1.41  1318.0    1316.8  
+BREAKOUT   SYMBIOTEC      TRIGGERED       1527.33    1528.0     0.95  1540.0   1537.33  
+PULLBACK   ARFIN          WAIT               97.0      93.7    -0.48   92.71     93.12  4.63% below trigger; below VWAP
+BREAKOUT   BHARTIARTL     WAIT            2122.12    2089.0    -0.86  2075.4   2082.97  2.25% below trigger; below VWAP
+PREBREAK   COFORGE        WAIT            2130.03    2098.7     1.09  2031.0   2050.78  4.88% below trigger; below VWAP
+PULLBACK   INDUSTOWER     WAIT             384.03    380.05     -0.8   379.9    379.55  1.09% below trigger
+PULLBACK   MONQ50         WAIT             230.23     224.9    -1.18  224.79    224.64  2.42% below trigger
+PULLBACK   63MOONS        SKIP_GAPDOWN     959.46     872.0    -2.68   868.2    869.47  gap down; below VWAP
+PREBREAK   APLAPOLLO      SKIP_GAPDOWN    2241.24    1554.9   -28.85  1569.0   1559.34  gap down
+BREAKOUT   APLLTD         SKIP_GAPUP       985.98    1013.5     5.01 1018.05   1022.18  opened >1.5% above trigger; below VWAP
+PULLBACK   APOLLO         SKIP_GAPUP       428.63     440.0     6.37  443.65    444.12  opened >1.5% above trigger; below VWAP
+BREAKOUT   ASAHIINDIA     SKIP_GAPUP      1040.74    1168.9     13.0 1180.95   1176.35  opened >1.5% above trigger
+PULLBACK   BLUESTARCO     SKIP_GAPUP      1581.58    1736.1    10.23  1742.8    1742.6  opened >1.5% above trigger
+PULLBACK   CEIGALL        SKIP_GAPDOWN     388.84     378.0    -1.58  375.75    376.78  gap down; below VWAP
+PULLBACK   DHANBANK       SKIP_GAPUP        33.41     39.28    19.83   38.57     39.01  opened >1.5% above trigger; below VWAP
+BREAKOUT   ENTERO         SKIP_GAPDOWN    1938.54    1841.7    -3.09  1845.0    1851.0  gap down; below VWAP
+BREAKOUT   GLENMARK       API_BUSY        2685.18                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
+BREAKOUT   HDFCBANK       SKIP_GAPUP       789.04     866.0     9.86  865.75     866.4  opened >1.5% above trigger; below VWAP
+PULLBACK   HLEGLAS        SKIP_GAPDOWN     433.98     390.3    -5.88   395.6    396.25  gap down; below VWAP
+BREAKOUT   ICICIBANK      SKIP_GAPUP      1572.77    1616.8      2.9  1621.9   1620.03  opened >1.5% above trigger
+PREBREAK   INFY           SKIP_GAPDOWN     1200.0    1161.0    -1.73  1170.4   1165.23  gap down
+PULLBACK   IPCALAB        SKIP_GAPDOWN    1996.99    1787.0    -7.97  1775.9   1775.91  gap down; below VWAP
+PREBREAK   ITCHOTELS      SKIP_GAPUP       178.18     191.0     9.51  195.14    195.21  opened >1.5% above trigger; below VWAP
+PULLBACK   JAIBALAJI      SKIP_GAPDOWN      69.37     63.55    -5.56   62.75     63.07  gap down; below VWAP
+BREAKOUT   MAHABANK       SKIP_GAPUP         87.0     96.25    10.75   97.86     97.47  opened >1.5% above trigger
+PREBREAK   MANKIND        SKIP_GAPUP      2563.76    2695.0      6.1  2684.5    2686.9  opened >1.5% above trigger; below VWAP
+PREBREAK   MANOMAY        API_BUSY         253.25                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
+PULLBACK   MOLBIO         SKIP_GAPUP      1379.38    1485.0    10.88  1498.0    1514.3  opened >1.5% above trigger; below VWAP
+BREAKOUT   MOTILALOFS     SKIP_GAPUP       1106.1    1226.0    11.25 1239.55   1237.48  opened >1.5% above trigger
+PULLBACK   MRPL           SKIP_GAPDOWN     177.08     166.4    -5.28  165.66    165.78  gap down; below VWAP
+BREAKOUT   NIFTY1         SKIP_GAPUP       279.99    284.76     2.88  286.88    286.21  opened >1.5% above trigger
+PREBREAK   SALSTEEL       SKIP_GAPDOWN      92.59      86.3    -4.57   86.29     86.58  gap down; below VWAP
+PULLBACK   SHILPAMED      SKIP_GAPDOWN     970.77     850.0     -9.8   856.0    853.28  gap down
+PREBREAK   SONACOMS       SKIP_GAPDOWN     919.62     880.0    -2.22  902.15    894.85  gap down
+PULLBACK   SUNTV          SKIP_GAPUP       607.31    640.35     7.54  640.85    642.52  opened >1.5% above trigger; below VWAP
+PREBREAK   SYNGENE        SKIP_GAPUP       427.13     450.0     7.84   446.0    447.74  opened >1.5% above trigger; below VWAP
+PULLBACK   TARIL          SKIP_GAPDOWN     312.91     292.0    -4.75  300.05    298.15  gap down
+PREBREAK   TRENT          SKIP_GAPUP      3133.13    3287.8     6.78  3318.0   3311.29  opened >1.5% above trigger
+PREBREAK   UNIONBANK      SKIP_GAPUP       189.09    211.63    13.17  214.23    213.37  opened >1.5% above trigger
+PULLBACK   WHIRLPOOL      SKIP_GAPDOWN     832.98    791.95     -4.2   795.6    794.96  gap down
+PREBREAK   WIPRO          SKIP_GAPDOWN      201.9     193.0    -2.53  193.66    192.64  gap down
 Status guide: TRIGGERED = price crossed trigger and is within 1.5%; WAIT = not yet; SKIP_* / RUNAWAY = do not enter. Not financial advice.
