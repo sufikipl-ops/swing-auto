@@ -1,49 +1,67 @@
-GAP CHECK 2026-12-31 09:26 IST (screen data date from screen_latest.csv)
+GAP CHECK 2027-01-01 09:26 IST (screen data date from screen_latest.csv)
 screen data date: 2026-11-06 | candidates: 45
 setup      symbol         status          trigger      open     gap%     ltp      vwap  note
-PULLBACK   BLUESTARCO     TRIGGERED       1581.58    1578.0     0.19  1551.2    1542.9  
-BREAKOUT   MAHABANK       TRIGGERED          87.0     87.02     0.13   85.55     86.06  below VWAP
-BREAKOUT   NIFTY1         TRIGGERED        279.99    276.19    -0.22  278.86     278.6  
-PREBREAK   SYNGENE        RUNAWAY          427.13     431.0     3.28  435.85    435.51  LTP >1.5% above trigger
-PULLBACK   63MOONS        SKIP_GAPDOWN     959.46     826.0    -7.81   816.8     824.6  gap down; below VWAP
-PREBREAK   APLAPOLLO      SKIP_GAPDOWN    2241.24    1569.0    -28.2  1564.1   1567.35  gap down; below VWAP
-BREAKOUT   APLLTD         SKIP_GAPUP       985.98    1146.0    18.74  1131.3   1139.87  opened >1.5% above trigger; below VWAP
-PULLBACK   APOLLO         SKIP_GAPDOWN     428.63    404.65    -2.18   402.6    402.39  gap down
-PULLBACK   ARFIN          SKIP_GAPUP         97.0    114.14    21.23   115.5    114.73  opened >1.5% above trigger
-BREAKOUT   ASAHIINDIA     SKIP_GAPUP      1040.74    1133.6     9.58  1122.9   1127.63  opened >1.5% above trigger; below VWAP
-BREAKOUT   BHARTIARTL     SKIP_GAPDOWN    2122.12    1957.9    -7.09  1944.0    1947.3  gap down; below VWAP
-PULLBACK   CEIGALL        SKIP_GAPDOWN     388.84     371.0     -3.4   368.9     369.5  gap down; below VWAP
-PREBREAK   COFORGE        SKIP_GAPUP      2130.03    2280.0     9.83  2240.5   2251.83  opened >1.5% above trigger; below VWAP
-PULLBACK   DHANBANK       API_BUSY          33.41                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
-BREAKOUT   ENTERO         SKIP_GAPDOWN    1938.54    1684.1   -11.38  1650.9   1659.97  gap down; below VWAP
-BREAKOUT   GLENMARK       SKIP_GAPUP      2685.18    3373.0    30.23  3314.8   3336.53  opened >1.5% above trigger; below VWAP
-BREAKOUT   HDFCBANK       SKIP_GAPUP       789.04     836.5     6.12   839.7    837.73  opened >1.5% above trigger
-PULLBACK   HLEGLAS        SKIP_GAPUP       433.98     499.0    20.33  484.05    484.81  opened >1.5% above trigger; below VWAP
-BREAKOUT   ICICIBANK      SKIP_GAPUP      1572.77    1621.9     3.23  1630.8    1631.0  opened >1.5% above trigger; below VWAP
-PULLBACK   INDUSTOWER     SKIP_GAPDOWN     384.03     355.0    -7.33  357.55    356.49  gap down
-PREBREAK   INFY           SKIP_GAPDOWN     1200.0    1089.0    -7.82  1093.7   1091.07  gap down
-PULLBACK   IPCALAB        SKIP_GAPDOWN    1996.99    1810.0    -6.79  1800.6    1805.5  gap down; below VWAP
-PREBREAK   ITCHOTELS      SKIP_GAPUP       178.18     201.0    15.25  199.29    199.63  opened >1.5% above trigger; below VWAP
-PULLBACK   JAIBALAJI      SKIP_GAPDOWN      69.37     61.11    -9.18   61.46     61.43  gap down
-BREAKOUT   LT             SKIP_GAPUP      4121.82    4215.0     2.36  4169.4   4183.13  opened >1.5% above trigger; below VWAP
-BREAKOUT   LUMAXTECH      SKIP_GAPUP      2344.84    2770.0    19.02  2698.8    2726.8  opened >1.5% above trigger; below VWAP
-PREBREAK   MANKIND        API_BUSY        2563.76                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
-PREBREAK   MANOMAY        API_BUSY         253.25                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
-PULLBACK   MOLBIO         SKIP_GAPUP      1379.38    1443.1     7.75  1430.8   1431.21  opened >1.5% above trigger; below VWAP
-PULLBACK   MONQ50         SKIP_GAPDOWN     230.23    197.79   -13.09  196.69    198.18  gap down; below VWAP
-BREAKOUT   MOTILALOFS     SKIP_GAPUP       1106.1    1316.3    19.45  1309.4    1314.9  opened >1.5% above trigger; below VWAP
-PULLBACK   MRPL           API_BUSY         177.08                                       no candles yet API: Too many requests
-PULLBACK   PWL            SKIP_GAPUP       132.33     141.0     8.46  140.61    140.95  opened >1.5% above trigger; below VWAP
-BREAKOUT   SAILIFE        SKIP_GAPUP      1816.71    2243.2    25.66  2182.7    2201.9  opened >1.5% above trigger; below VWAP
-PREBREAK   SALSTEEL       SKIP_GAPDOWN      92.59      81.9    -9.43    81.2     81.13  gap down
+PULLBACK   63MOONS        SKIP_GAPDOWN     959.46     822.0    -8.26  819.35     821.3  gap down; below VWAP
+PREBREAK   APLAPOLLO      NO_DATA         2241.24                                       no candles yet API: HTTP 404 not found
+BREAKOUT   APLLTD         NO_DATA          985.98                                       no candles yet API: HTTP 404 not found
+PULLBACK   APOLLO         SKIP_GAPDOWN     428.63     405.5    -1.97  403.85     403.6  gap down
+PULLBACK   ARFIN          SKIP_GAPUP         97.0    119.32    26.73  117.97    118.36  opened >1.5% above trigger; below VWAP
+BREAKOUT   ASAHIINDIA     NO_DATA         1040.74                                       no candles yet API: HTTP 404 not found
+BREAKOUT   BHARTIARTL     SKIP_GAPDOWN    2122.12    1955.0    -7.22  1957.4    1957.1  gap down
+PULLBACK   BLUESTARCO     SKIP_GAPDOWN    1581.58    1548.5    -1.68  1557.7    1558.8  gap down; below VWAP
+PULLBACK   CEIGALL        SKIP_GAPDOWN     388.84     367.0    -4.44   370.0    369.39  gap down
+PREBREAK   COFORGE        NO_DATA         2130.03                                       no candles yet API: HTTP 404 not found
+PULLBACK   DHANBANK       SKIP_GAPUP        33.41     37.18    13.42    36.9      37.0  opened >1.5% above trigger; below VWAP
+BREAKOUT   ENTERO         NO_DATA         1938.54                                       no candles yet API: HTTP 404 not found
+BREAKOUT   GLENMARK       NO_DATA         2685.18                                       no candles yet API: HTTP 502 <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h
+BREAKOUT   HDFCBANK       NO_DATA          789.04                                       no candles yet API: HTTP 404 not found
+PULLBACK   HLEGLAS        NO_DATA          433.98                                       no candles yet API: ERR Expecting value: line 1 column 1 (char 0)
+BREAKOUT   ICICIBANK      NO_DATA         1572.77                                       no candles yet API: HTTP 404 not found
+PULLBACK   INDUSTOWER     NO_DATA          384.03                                       no candles yet API: HTTP 502 <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h
+PREBREAK   INFY           NO_DATA          1200.0                                       no candles yet API: HTTP 404 not found
+PULLBACK   IPCALAB        SKIP_GAPDOWN    1996.99    1812.1    -6.68  1806.1   1806.45  gap down; below VWAP
+PREBREAK   ITCHOTELS      NO_DATA          178.18                                       no candles yet API: HTTP 404 not found
+PULLBACK   JAIBALAJI      SKIP_GAPDOWN      69.37      62.5    -7.12   62.43     62.59  gap down; below VWAP
+BREAKOUT   LT             NO_DATA         4121.82                                       no candles yet API: HTTP 502 <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h
+BREAKOUT   LUMAXTECH      NO_DATA         2344.84                                       no candles yet API: HTTP 404 not found
+BREAKOUT   MAHABANK       NO_DATA            87.0                                       no candles yet API: HTTP 404 not found
+PREBREAK   MANKIND        NO_DATA         2563.76                                       no candles yet API: HTTP 404 not found
+PREBREAK   MANOMAY        NO_DATA          253.25                                       no candles yet API: HTTP 404 not found
+PULLBACK   MOLBIO         SKIP_GAPUP      1379.38    1455.0     8.64  1450.9    1451.4  opened >1.5% above trigger; below VWAP
+PULLBACK   MONQ50         SKIP_GAPDOWN     230.23    201.34   -11.53  196.86    197.99  gap down; below VWAP
+BREAKOUT   MOTILALOFS     NO_DATA          1106.1                                       no candles yet API: HTTP 404 not found
+PULLBACK   MRPL           SKIP_GAPDOWN     177.08     143.0    -18.6   143.0    143.26  gap down; below VWAP
+BREAKOUT   NIFTY1         NO_DATA          279.99                                       no candles yet API: HTTP 404 not found
+PULLBACK   PWL            NO_DATA          132.33                                       no candles yet API: HTTP 502 <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h
+BREAKOUT   SAILIFE        NO_DATA         1816.71                                       no candles yet API: HTTP 404 not found
+PREBREAK   SALSTEEL       NO_DATA           92.59                                       no candles yet API: HTTP 404 not found
 PULLBACK   SHILPAMED      API_BUSY         970.77                                       no candles yet API: HTTP 403 Access denied because of exceeding access rate
-BREAKOUT   SHYAMMETL      SKIP_GAPDOWN     1306.3    1248.5    -4.01  1252.4   1254.93  gap down; below VWAP
-PREBREAK   SONACOMS       SKIP_GAPUP       919.62    1021.0    13.44 1010.85   1013.37  opened >1.5% above trigger; below VWAP
-PULLBACK   SUNTV          SKIP_GAPDOWN     607.31     552.2    -7.26  547.55     548.1  gap down; below VWAP
-BREAKOUT   SYMBIOTEC      SKIP_GAPUP      1527.33    1734.0    14.56  1714.4   1724.13  opened >1.5% above trigger; below VWAP
-PULLBACK   TARIL          SKIP_GAPDOWN     312.91     255.7   -16.59   258.5    257.46  gap down
-PREBREAK   TRENT          SKIP_GAPUP      3133.13    3322.2      7.9  3282.3    3295.5  opened >1.5% above trigger; below VWAP
-PREBREAK   UNIONBANK      SKIP_GAPUP       189.09     198.3     6.04  196.81     197.2  opened >1.5% above trigger; below VWAP
-PULLBACK   WHIRLPOOL      SKIP_GAPDOWN     832.98    742.15   -10.23   733.2    735.25  gap down; below VWAP
-PREBREAK   WIPRO          SKIP_GAPDOWN      201.9     185.0    -6.57  184.07     184.1  gap down; below VWAP
+BREAKOUT   SHYAMMETL      NO_DATA          1306.3                                       no candles yet API: HTTP 404 not found
+PREBREAK   SONACOMS       SKIP_GAPUP       919.62    1026.1    14.01  1020.2   1021.33  opened >1.5% above trigger; below VWAP
+PULLBACK   SUNTV          NO_DATA          607.31                                       no candles yet API: HTTP 502 <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h
+BREAKOUT   SYMBIOTEC      NO_DATA         1527.33                                       no candles yet API: HTTP 404 not found
+PREBREAK   SYNGENE        NO_DATA          427.13                                       no candles yet API: HTTP 404 not found
+PULLBACK   TARIL          SKIP_GAPDOWN     312.91     261.7   -14.63  261.85    261.33  gap down
+PREBREAK   TRENT          SKIP_GAPUP      3133.13    3361.0     9.16  3356.1   3357.03  opened >1.5% above trigger; below VWAP
+PREBREAK   UNIONBANK      SKIP_GAPUP       189.09     196.7     5.19  195.86    195.91  opened >1.5% above trigger; below VWAP
+PULLBACK   WHIRLPOOL      NO_DATA          832.98                                       no candles yet API: HTTP 502 <html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h
+PREBREAK   WIPRO          NO_DATA           201.9                                       no candles yet API: HTTP 404 not found
 Status guide: TRIGGERED = price crossed trigger and is within 1.5%; WAIT = not yet; SKIP_* / RUNAWAY = do not enter. Not financial advice.
